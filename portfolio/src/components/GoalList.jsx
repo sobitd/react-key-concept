@@ -1,13 +1,16 @@
-import FirstGoal from "./FirstGoal";
-import SecondGoal from "./SecondGoal";
-import ThirdGoal from "./ThirdGoal";
+import Goal from "./Goal";
 
-export default function GoalList() {
+export default function GoalList({goals}) {
     return (
-        <div>
-            <FirstGoal/>
-            <SecondGoal/>
-            <ThirdGoal/>
-        </div>
+        <main>
+            <ul>
+                {goals.map((goal, index) => (
+                    <li key={index}>
+                        <Goal goal={goal} />
+                    </li>
+                ))}
+            </ul>
+        </main>
     )
 }
+           

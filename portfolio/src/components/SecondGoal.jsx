@@ -1,6 +1,6 @@
 export default function SecondGoal() {
     return (
-        <div>
+        <li>
             <h2>Allow you to practice what you learned</h2>
             <p>
                 Reading and learning is fun and helpful but 
@@ -8,6 +8,6 @@ export default function SecondGoal() {
                 with it! That's why I want to prepare many exercises
                 that allow you to practice what you learned.
             </p>
-        </div>
+        </li>
     )
 }
